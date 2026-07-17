@@ -235,6 +235,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 - <img src="https://framerusercontent.com/images/0Bw7GwbNXUBxOAp9pyM0VPOlphg.png" height="14" /> [Skyvern](https://github.com/Skyvern-AI/skyvern/tree/main/integrations/mcp) - MCP to let Claude or your own LLM control your browser
 - <img src="https://searx.space/favicon.png" height="14" /> [Ihor-Sokoliuk/MCP-SearXNG](https://github.com/ihor-sokoliuk/mcp-searxng) - A Model Context Protocol Server for [SearXNG](https://docs.searxng.org)
 - <img src="https://pragmar.com/media/static/images/mcp-server-webcrawl/favicon.png" height="14" /> [mcp-server-webcrawl](https://github.com/pragmar/mcp-server-webcrawl) - Advanced search and retrieval for web crawler data. Supports WARC, wget, Katana, SiteOne, and InterroBot crawlers.
+- <img src="https://cdn.simpleicons.org/markdown" height="14"/> [mdapi](https://github.com/lightwheel10/mdapi-mcp) - Convert any web page or raw HTML into clean, LLM-ready Markdown or structured JSON (Readability article extraction, optional headless-browser rendering for JS-heavy sites). Remote MCP server at https://md.fastdb.in/mcp with x402 pay-per-call (USDC on Base) — no signup or API key.
 
 <br />
 
